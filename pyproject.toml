@@ -14,10 +14,10 @@ packages = [
 [tool.poetry.dependencies]
 python = ">=3.10,<3.13"
 crewai = "^0.22.5"
-unstructured = "0.10.25"
+unstructured = "0.18.18"
 pyowm = "3.3.0"
 tools = "^0.1.9"
-langchain-community = "^0.0.25"
+langchain-community = "^0.0.38"
 google-api-python-client = "^2.120.0"
 isodate = "^0.6.1"
 youtube-transcript-api = "^0.6.2"
